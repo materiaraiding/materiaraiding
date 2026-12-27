@@ -299,8 +299,22 @@ TOP strats are similar (but not identical!) to NA, which are *substantially* dif
 
 ::: details NA Differences
 
-For NA players, both DPS and supports move during P6 WC2 instead of DPS not moving. DPS dodge CW, supports CCW.
-![](/images/ultimate/top-exasquares.webp)
+As mentioned in raid roles section:
+D1 = M1
+D2 = M2
+D3 = Phys Range/R1
+D4 = Caster/R2
+- OCE keeps Phys Range in D3 and Casters in D4; they do not swap positions.
+
+- **1. Omega Reconfigured**
+    - **Transition**
+        - AMs are **not** used for this mechanic; using AMs here will cause you to get laughed at and ignored.
+    - **Monitors**: 
+        - AMs are **not** used for this mechanic; using AMs here will cause you to get laughed at and ignored.
+- **2. Alpha Omega**
+    - **Cosmo Arrow 2**: For NA players, both DPS and supports move during P6 WC2 instead of DPS not moving. DPS dodge CW, supports CCW.
+      ![](/images/ultimate/top-exasquares.webp)
+    - **Cosmo Meteor**: After baiting the large puddle AOE, MT must go to the 4 Waymark (North-West).
 
 [Full TOP OCE Guide](/ultimate/top)
 :::
