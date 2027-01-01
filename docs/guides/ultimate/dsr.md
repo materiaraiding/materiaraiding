@@ -354,8 +354,6 @@ Each stack will move 4 notches in the same direction as the knights (**clockwise
 
 Just before these stacks and cleaves go off, Thordan and a large red eye that appeared around the arena will perform a gaze attack that must be avoided.
 
-_(Diagram to be added; Check raidplan for now)_
-
 After the last AoEs resolve, various knights will appear around the arena alongside thordan, preparing to cast various new mechanics in tandem. This set of mechanics is referred to as: **Meteors**.
 
 #### Meteors
@@ -542,7 +540,7 @@ Tethers can be swapped by standing on a player of the opposite colour so be care
 
 All melee (MT, ST, D1, D2) will want to begin the mechanic with **red** tethers. Any melee with the wrong colour walks to the middle and **stacks on Estinien**; the ranged player with the wrong colour does the same, so both can swap and receive the correct tether. Supports move to the **Red** eye, DPS to the **Blue** eye as seen below:
 
-_(Diagram to be added; Check raidplan for now)_
+<img width="791" height="471" alt="image" src="https://github.com/user-attachments/assets/2dede6ba-6f00-4099-851f-164e33d5e86f" />
 
 Once the yellow orb grows **twice**, all melee walk into it together for a pair stack, then split and stand on top of their ranged partner, swapping tethers before moving to the middle. Ranged players wait for their own orb to grow twice before walking in. Everyone then moves to the **Blue** eye: red-tether (now ranged) players form a square around the eye, melee stack underneath it.
 
@@ -604,6 +602,8 @@ Stay on your own side of the arena here. All **mechanic** players carry a **Magi
 
 Everyone will then make their way to the **Warrior** as he will shortly cast a donut AOE. Stack near Thordan, with the two lightning AOEs spread near the rear of the donut to form a "Mickey Mouse" shape.
 
+<img width="460" height="447" alt="image" src="https://github.com/user-attachments/assets/365bb62d-55cb-467b-8d3e-75e8936419fa" />
+
 ::: info NOTE
 Both bait players should avoid overlapping their baits on top of the stack to leave room for the rest of the party. It's fine to walk away from the safe spot and loop back in time.
 :::
@@ -638,9 +638,9 @@ Knight
 
 As OCE runs **Dooms south**: using the line-up above, each **Doom** ^[Doom] player positions themselves 1-4 along the relative south wall, counting **clockwise**. Non-Doom players do the opposite, lining up 1-4 along the relative north wall.
 
-The exact intercardinal positions can be finnicky due to upcoming cleaves through the arena. In general intercardinal players should lean **toward the center** of the arena, using the waymark.
+The exact intercardinal positions can be finnicky due to upcoming cleaves through the arena. In general intercardinal players should lean **toward the center** of the arena, using the waymark as a guide (stand ~a couple notches from the waymark).
 
-_(Diagram to be added; Check raidplan for now)_
+<img width="874" height="848" alt="image" src="https://github.com/user-attachments/assets/0ecd16b2-5984-4876-aa4a-2b44a6951082" />
 
 Once in position, the dragon dives and the knight's lightning spread resolve. Because one of the dragons is the same one from **Wrath**, there will also be twisters.
 
@@ -680,7 +680,7 @@ Without a break, 8 meteors will spawn on each cardinal and intercardinal. The 3 
 Killing the meteors causes Thordan to jump back to the arena and perform another **Ancient Quaga**, followed by 2 more AOE auto-attacks into **Heavenly Heel** and an **Ascalon's Might** tankbuster.
 
 ::: warning
-Players **must** stop damaging Thordan below **2.8%** HP. If Thordan dies here, the fight becomes **impossible** to beat, as he will wipe the party at the end of Phase 6. Once this threshold is reached, Thordan will say **"I yield..."** and drop to one knee.
+Players **must** stop damaging Thordan below **2.8%** HP. If Thordan dies here, the fight becomes **impossible** to beat, as he will wipe the party at the end of Phase 6 (you can still practice Phase 6 if progging). Once this threshold is reached, Thordan will say **"I yield..."** and drop to one knee.
 :::
 
 Players then immediately position south for the next phase:
@@ -720,6 +720,8 @@ Each **fire-tether** player must stack with an **ice-tether** player to cancel b
 ::: info NOTE
 Since we can't predict who gets targeted, the strategy has 3 groups of 2: one **"plant"** per group, and one **"flex"** player who swaps out if their partner ends up with the same tether type.
 :::
+
+<img width="388" height="430" alt="image" src="https://github.com/user-attachments/assets/c69c82d6-a5c2-4ed1-bef3-b4c99d7e9bc5" />
 
 Tanks don't need to worry about tethers — instead, watch both dragons' mouths to see whether a single or 2-person tankbuster is coming:
 
@@ -772,6 +774,10 @@ Two separately baited tankbusters, with only a quarter of the arena safe. Read a
 - Hraesvelgr's head is either **low** (busters on the **2 closest players**) or **high** (busters on the **2 furthest players**).
 
 Once the safe quadrant is found, **Tanks** position to bait the buster while the rest of the party groups on the opposite side.
+
+<img width="859" height="802" alt="image" src="https://github.com/user-attachments/assets/9f282efc-fe87-4501-ac56-7d7cb95c787f" />
+
+_In this example, Nidhogg cleaves the west side of the arena and Hraesvelgr cleaves north, so the south east quadrant is safe. Hraesvelgr's head is low, so tanks are close to him while the party stacks far._
 
 Both dragons return and auto-attack a few times. **Mortal Vow** ^[Mortal Vow] now passes: the **current holder** and the **Main Tank** go mid, passing the debuff — everyone else stay clear of middle.
 
@@ -840,6 +846,10 @@ The same tankbuster pattern as **Hallowed Wings 1**, but instead of Nidhogg cutt
 Hraesvelgr's cleave is **slightly bigger than 50% of the arena**. The **Hot Wings** pattern's safe line can be especially tight due to this.
 :::
 
+<img width="1489" height="944" alt="image" src="https://github.com/user-attachments/assets/e79c541c-7a73-49f2-a3f9-047b32b6a66d" />
+
+_Hot Wing + tanks close example. Use frontal arrow tip of the boss hitboxes or the blue waymarks as a guide to stand on the safe side without overextending into the Hot Wing AoE._
+
 Another **Mortal Vow** ^[Mortal Vow] pass follows this: **Off Tank** passes to D1, unless D1 held the first vow (in which case D2 passes instead, since D1 will have ^[Mortal Atonement]). Everyone else, once again, stay away from mid.
 
 Both dragons then begin to cast:
@@ -866,6 +876,8 @@ Tanks again check both dragons' mouths:
 ::: info NOTE
 Melee players should pay particular attention to floor patterning to position correctly here.
 :::
+
+<img width="677" height="676" alt="image" src="https://github.com/user-attachments/assets/905b9ba8-1996-4697-9162-c7e511f30071" />
 
 #### Cauterize
 
